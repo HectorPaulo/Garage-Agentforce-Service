@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Vehicle_Main_Symptom__c</fullName>
+    <label>Vehicle Main Symptom</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Vehicle_Affected_System__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetName>Vehicle_Main_Symptom</valueSetName>
+        <valueSettings>
+            <controllingFieldValue>Engine</controllingFieldValue>
+            <valueName>Will not start / Cranks but won&apos;t start</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engine</controllingFieldValue>
+            <valueName>Loss of power upon acceleration</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engine</controllingFieldValue>
+            <valueName>Visible exhaust smoke</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engine</controllingFieldValue>
+            <valueName>Metallic knocking or rattling noise</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engine</controllingFieldValue>
+            <valueName>Oil leak</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engine</controllingFieldValue>
+            <valueName>Flashing Check Engine light</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Transmission</controllingFieldValue>
+            <valueName>Hard shifting / Jerking</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Transmission</controllingFieldValue>
+            <valueName>Gears won&apos;t engage / Slipping gears</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Transmission</controllingFieldValue>
+            <valueName>Red fluid leak (Transmission Fluid)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Transmission</controllingFieldValue>
+            <valueName>Whining or humming noise when shifting</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Transmission</controllingFieldValue>
+            <valueName>Excessive vibration when accelerating</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Brakes</controllingFieldValue>
+            <valueName>Spongy pedal / Pedal goes to the floor</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Brakes</controllingFieldValue>
+            <valueName>Squeaking or grinding noise when braking</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Brakes</controllingFieldValue>
+            <valueName>Steering wheel vibration when braking</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Brakes</controllingFieldValue>
+            <valueName>Brake fluid leak</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Brakes</controllingFieldValue>
+            <valueName>ABS warning light on</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Suspension and Steering</controllingFieldValue>
+            <valueName>Stiff or hard steering</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Suspension and Steering</controllingFieldValue>
+            <valueName>Clunking noise over bumps</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Suspension and Steering</controllingFieldValue>
+            <valueName>Vehicle pulls to one side</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Suspension and Steering</controllingFieldValue>
+            <valueName>Uneven tire wear</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Electrical and Electronic System</controllingFieldValue>
+            <valueName>Dead battery / Won&apos;t hold charge</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Electrical and Electronic System</controllingFieldValue>
+            <valueName>Exterior lights not working</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Electrical and Electronic System</controllingFieldValue>
+            <valueName>Power windows or locks malfunctioning</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Electrical and Electronic System</controllingFieldValue>
+            <valueName>Infotainment / Screen failure</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Electrical and Electronic System</controllingFieldValue>
+            <valueName>Burning plastic smell / Short circuit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cooling System</controllingFieldValue>
+            <valueName>Temperature gauge maxed out (Overheating)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cooling System</controllingFieldValue>
+            <valueName>Visible coolant leak</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cooling System</controllingFieldValue>
+            <valueName>Radiator fan not turning on</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cooling System</controllingFieldValue>
+            <valueName>Excessive coolant consumption (no visible leak)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HVAC (Heating, Ventilation, and Air Conditioning)</controllingFieldValue>
+            <valueName>A/C not blowing cold air</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HVAC (Heating, Ventilation, and Air Conditioning)</controllingFieldValue>
+            <valueName>Foul smell when turning on A/C</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HVAC (Heating, Ventilation, and Air Conditioning)</controllingFieldValue>
+            <valueName>Strange noise behind the dash when turned on</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>HVAC (Heating, Ventilation, and Air Conditioning)</controllingFieldValue>
+            <valueName>Blower motor not pushing air</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Front</fullName>
+        <default>false</default>
+        <label>Front</label>
+    </customValue>
+    <customValue>
+        <fullName>Rear</fullName>
+        <default>false</default>
+        <label>Rear</label>
+    </customValue>
+    <customValue>
+        <fullName>Left Side</fullName>
+        <default>false</default>
+        <label>Left Side</label>
+    </customValue>
+    <customValue>
+        <fullName>Right Side</fullName>
+        <default>false</default>
+        <label>Right Side</label>
+    </customValue>
+    <customValue>
+        <fullName>Front Left</fullName>
+        <default>false</default>
+        <label>Front Left</label>
+    </customValue>
+    <customValue>
+        <fullName>Front Right</fullName>
+        <default>false</default>
+        <label>Front Right</label>
+    </customValue>
+    <customValue>
+        <fullName>Rear Left</fullName>
+        <default>false</default>
+        <label>Rear Left</label>
+    </customValue>
+    <customValue>
+        <fullName>Rear Right</fullName>
+        <default>false</default>
+        <label>Rear Right</label>
+    </customValue>
+    <customValue>
+        <fullName>Underhood</fullName>
+        <default>false</default>
+        <label>Underhood</label>
+    </customValue>
+    <customValue>
+        <fullName>Undercarriage</fullName>
+        <default>false</default>
+        <label>Undercarriage</label>
+    </customValue>
+    <customValue>
+        <fullName>Interior</fullName>
+        <default>false</default>
+        <label>Interior</label>
+    </customValue>
+    <masterLabel>Component Location</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

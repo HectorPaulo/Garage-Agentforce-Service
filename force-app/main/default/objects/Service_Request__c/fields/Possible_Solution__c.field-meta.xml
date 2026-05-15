@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Possible_Solution__c</fullName>
+    <label>Posible Solución</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Vehicle_Main_Symptom__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetName>Possible_Solution</valueSetName>
+        <valueSettings>
+            <controllingFieldValue>Temperature gauge maxed out (Overheating)</controllingFieldValue>
+            <valueName>Coolant Flush</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Temperature gauge maxed out (Overheating)</controllingFieldValue>
+            <valueName>Radiator Fan Replacement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Spongy pedal / Pedal goes to the floor</controllingFieldValue>
+            <valueName>Brake System Bleed / Fluid Top-off</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Squeaking or grinding noise when braking</controllingFieldValue>
+            <valueName>Brake Pad Replacement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Squeaking or grinding noise when braking</controllingFieldValue>
+            <valueName>Brake Rotor Resurfacing / Replacement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>ABS warning light on</controllingFieldValue>
+            <valueName>ABS Sensor Diagnosis and Repair</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Vehicle pulls to one side</controllingFieldValue>
+            <valueName>Wheel Alignment</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Vehicle pulls to one side</controllingFieldValue>
+            <valueName>Suspension Bushing Replacement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Will not start / Cranks but won&apos;t start</controllingFieldValue>
+            <valueName>Starter Motor Replacement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Will not start / Cranks but won&apos;t start</controllingFieldValue>
+            <valueName>Spark Plug Replacement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hard shifting / Jerking</controllingFieldValue>
+            <valueName>Engine Diagnostics Scan</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Hard shifting / Jerking</controllingFieldValue>
+            <valueName>Transmission Fluid Service</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Dead battery / Won&apos;t hold charge</controllingFieldValue>
+            <valueName>Battery Replacement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Dead battery / Won&apos;t hold charge</controllingFieldValue>
+            <valueName>Alternator Test and Replacement</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

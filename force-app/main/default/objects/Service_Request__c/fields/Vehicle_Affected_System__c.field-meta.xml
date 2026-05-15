@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Vehicle_Affected_System__c</fullName>
+    <label>Vehicle Affected System</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Vehicle_Model__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetName>Affected_System</valueSetName>
+        <valueSettings>
+            <controllingFieldValue>Versa</controllingFieldValue>
+            <controllingFieldValue>Sentira</controllingFieldValue>
+            <controllingFieldValue>March</controllingFieldValue>
+            <controllingFieldValue>Kicks</controllingFieldValue>
+            <controllingFieldValue>NP300</controllingFieldValue>
+            <valueName>Engine</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Versa</controllingFieldValue>
+            <controllingFieldValue>Sentira</controllingFieldValue>
+            <controllingFieldValue>March</controllingFieldValue>
+            <controllingFieldValue>Kicks</controllingFieldValue>
+            <controllingFieldValue>NP300</controllingFieldValue>
+            <valueName>Transmission</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Versa</controllingFieldValue>
+            <controllingFieldValue>Sentira</controllingFieldValue>
+            <controllingFieldValue>March</controllingFieldValue>
+            <controllingFieldValue>Kicks</controllingFieldValue>
+            <controllingFieldValue>NP300</controllingFieldValue>
+            <valueName>Brakes</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Versa</controllingFieldValue>
+            <controllingFieldValue>Sentira</controllingFieldValue>
+            <controllingFieldValue>March</controllingFieldValue>
+            <controllingFieldValue>Kicks</controllingFieldValue>
+            <controllingFieldValue>NP300</controllingFieldValue>
+            <valueName>Suspension and Steering</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Versa</controllingFieldValue>
+            <controllingFieldValue>Sentira</controllingFieldValue>
+            <controllingFieldValue>March</controllingFieldValue>
+            <controllingFieldValue>Kicks</controllingFieldValue>
+            <controllingFieldValue>NP300</controllingFieldValue>
+            <valueName>Electrical and Electronic System</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Versa</controllingFieldValue>
+            <controllingFieldValue>Sentira</controllingFieldValue>
+            <controllingFieldValue>March</controllingFieldValue>
+            <controllingFieldValue>Kicks</controllingFieldValue>
+            <controllingFieldValue>NP300</controllingFieldValue>
+            <valueName>Cooling System</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Versa</controllingFieldValue>
+            <controllingFieldValue>Sentira</controllingFieldValue>
+            <controllingFieldValue>March</controllingFieldValue>
+            <controllingFieldValue>Kicks</controllingFieldValue>
+            <controllingFieldValue>NP300</controllingFieldValue>
+            <valueName>HVAC (Heating, Ventilation, and Air Conditioning)</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

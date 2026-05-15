@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Symptom__c</fullName>
+    <label>Symptom</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Will not start / Cranks but won&amp;apos;t start</fullName>
+                <default>false</default>
+                <label>Will not start / Cranks but won&amp;apos;t start</label>
+            </value>
+            <value>
+                <fullName>Loss of power upon acceleration</fullName>
+                <default>false</default>
+                <label>Loss of power upon acceleration</label>
+            </value>
+            <value>
+                <fullName>Visible exhaust smoke</fullName>
+                <default>false</default>
+                <label>Visible exhaust smoke</label>
+            </value>
+            <value>
+                <fullName>Metallic knocking or rattling noise</fullName>
+                <default>false</default>
+                <label>Metallic knocking or rattling noise</label>
+            </value>
+            <value>
+                <fullName>Oil leak</fullName>
+                <default>false</default>
+                <label>Oil leak</label>
+            </value>
+            <value>
+                <fullName>Flashing Check Engine light</fullName>
+                <default>false</default>
+                <label>Flashing Check Engine light</label>
+            </value>
+            <value>
+                <fullName>Hard shifting / Jerking</fullName>
+                <default>false</default>
+                <label>Hard shifting / Jerking</label>
+            </value>
+            <value>
+                <fullName>Gears won&amp;apos;t engage / Slipping gears</fullName>
+                <default>false</default>
+                <label>Gears won&amp;apos;t engage / Slipping gears</label>
+            </value>
+            <value>
+                <fullName>Red fluid leak (Transmission Fluid)</fullName>
+                <default>false</default>
+                <label>Red fluid leak (Transmission Fluid)</label>
+            </value>
+            <value>
+                <fullName>Whining or humming noise when shifting</fullName>
+                <default>false</default>
+                <label>Whining or humming noise when shifting</label>
+            </value>
+            <value>
+                <fullName>Excessive vibration when accelerating</fullName>
+                <default>false</default>
+                <label>Excessive vibration when accelerating</label>
+            </value>
+            <value>
+                <fullName>Spongy pedal / Pedal goes to the floor</fullName>
+                <default>false</default>
+                <label>Spongy pedal / Pedal goes to the floor</label>
+            </value>
+            <value>
+                <fullName>Squeaking or grinding noise when braking</fullName>
+                <default>false</default>
+                <label>Squeaking or grinding noise when braking</label>
+            </value>
+            <value>
+                <fullName>Steering wheel vibration when braking</fullName>
+                <default>false</default>
+                <label>Steering wheel vibration when braking</label>
+            </value>
+            <value>
+                <fullName>Brake fluid leak</fullName>
+                <default>false</default>
+                <label>Brake fluid leak</label>
+            </value>
+            <value>
+                <fullName>ABS warning light on</fullName>
+                <default>false</default>
+                <label>ABS warning light on</label>
+            </value>
+            <value>
+                <fullName>Stiff or hard steering</fullName>
+                <default>false</default>
+                <label>Stiff or hard steering</label>
+            </value>
+            <value>
+                <fullName>Clunking noise over bumps</fullName>
+                <default>false</default>
+                <label>Clunking noise over bumps</label>
+            </value>
+            <value>
+                <fullName>Vehicle pulls to one side</fullName>
+                <default>false</default>
+                <label>Vehicle pulls to one side</label>
+            </value>
+            <value>
+                <fullName>Uneven tire wear</fullName>
+                <default>false</default>
+                <label>Uneven tire wear</label>
+            </value>
+            <value>
+                <fullName>Dead battery / Won&amp;apos;t hold charge</fullName>
+                <default>false</default>
+                <label>Dead battery / Won&amp;apos;t hold charge</label>
+            </value>
+            <value>
+                <fullName>Exterior lights not working</fullName>
+                <default>false</default>
+                <label>Exterior lights not working</label>
+            </value>
+            <value>
+                <fullName>Power windows or locks malfunctioning</fullName>
+                <default>false</default>
+                <label>Power windows or locks malfunctioning</label>
+            </value>
+            <value>
+                <fullName>Infotainment / Screen failure</fullName>
+                <default>false</default>
+                <label>Infotainment / Screen failure</label>
+            </value>
+            <value>
+                <fullName>Burning plastic smell / Short circuit</fullName>
+                <default>false</default>
+                <label>Burning plastic smell / Short circuit</label>
+            </value>
+            <value>
+                <fullName>Temperature gauge maxed out (Overheating)</fullName>
+                <default>false</default>
+                <label>Temperature gauge maxed out (Overheating)</label>
+            </value>
+            <value>
+                <fullName>Visible coolant leak</fullName>
+                <default>false</default>
+                <label>Visible coolant leak</label>
+            </value>
+            <value>
+                <fullName>Radiator fan not turning on</fullName>
+                <default>false</default>
+                <label>Radiator fan not turning on</label>
+            </value>
+            <value>
+                <fullName>Excessive coolant consumption (no visible leak)</fullName>
+                <default>false</default>
+                <label>Excessive coolant consumption (no visible leak)</label>
+            </value>
+            <value>
+                <fullName>A/C not blowing cold air</fullName>
+                <default>false</default>
+                <label>A/C not blowing cold air</label>
+            </value>
+            <value>
+                <fullName>Foul smell when turning on A/C</fullName>
+                <default>false</default>
+                <label>Foul smell when turning on A/C</label>
+            </value>
+            <value>
+                <fullName>Strange noise behind the dash when turned on</fullName>
+                <default>false</default>
+                <label>Strange noise behind the dash when turned on</label>
+            </value>
+            <value>
+                <fullName>Blower motor not pushing air</fullName>
+                <default>false</default>
+                <label>Blower motor not pushing air</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

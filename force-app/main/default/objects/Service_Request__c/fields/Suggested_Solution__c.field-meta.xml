@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Suggested_Solution__c</fullName>
+    <label>Suggested Solution</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Brake System Bleed / Fluid Top-off</fullName>
+                <default>false</default>
+                <label>Brake System Bleed / Fluid Top-off</label>
+            </value>
+            <value>
+                <fullName>Brake Pad Replacement</fullName>
+                <default>false</default>
+                <label>Brake Pad Replacement</label>
+            </value>
+            <value>
+                <fullName>Brake Rotor Resurfacing / Replacement</fullName>
+                <default>false</default>
+                <label>Brake Rotor Resurfacing / Replacement</label>
+            </value>
+            <value>
+                <fullName>ABS Sensor Diagnosis and Repair</fullName>
+                <default>false</default>
+                <label>ABS Sensor Diagnosis and Repair</label>
+            </value>
+            <value>
+                <fullName>Engine Diagnostics Scan</fullName>
+                <default>false</default>
+                <label>Engine Diagnostics Scan</label>
+            </value>
+            <value>
+                <fullName>Battery Replacement</fullName>
+                <default>false</default>
+                <label>Battery Replacement</label>
+            </value>
+            <value>
+                <fullName>Alternator Test and Replacement</fullName>
+                <default>false</default>
+                <label>Alternator Test and Replacement</label>
+            </value>
+            <value>
+                <fullName>Starter Motor Replacement</fullName>
+                <default>false</default>
+                <label>Starter Motor Replacement</label>
+            </value>
+            <value>
+                <fullName>Oil and Filter Change</fullName>
+                <default>false</default>
+                <label>Oil and Filter Change</label>
+            </value>
+            <value>
+                <fullName>Spark Plug Replacement</fullName>
+                <default>false</default>
+                <label>Spark Plug Replacement</label>
+            </value>
+            <value>
+                <fullName>Transmission Fluid Service</fullName>
+                <default>false</default>
+                <label>Transmission Fluid Service</label>
+            </value>
+            <value>
+                <fullName>Coolant Flush</fullName>
+                <default>false</default>
+                <label>Coolant Flush</label>
+            </value>
+            <value>
+                <fullName>Radiator Fan Replacement</fullName>
+                <default>false</default>
+                <label>Radiator Fan Replacement</label>
+            </value>
+            <value>
+                <fullName>A/C Refrigerant Recharge</fullName>
+                <default>false</default>
+                <label>A/C Refrigerant Recharge</label>
+            </value>
+            <value>
+                <fullName>Wheel Alignment</fullName>
+                <default>false</default>
+                <label>Wheel Alignment</label>
+            </value>
+            <value>
+                <fullName>Suspension Bushing Replacement</fullName>
+                <default>false</default>
+                <label>Suspension Bushing Replacement</label>
+            </value>
+            <value>
+                <fullName>Power Steering Fluid Service</fullName>
+                <default>false</default>
+                <label>Power Steering Fluid Service</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

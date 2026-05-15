@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Brake System Bleed / Fluid Top-off</fullName>
+        <default>false</default>
+        <label>Brake System Bleed / Fluid Top-off</label>
+    </customValue>
+    <customValue>
+        <fullName>Brake Pad Replacement</fullName>
+        <default>false</default>
+        <label>Brake Pad Replacement</label>
+    </customValue>
+    <customValue>
+        <fullName>Brake Rotor Resurfacing / Replacement</fullName>
+        <default>false</default>
+        <label>Brake Rotor Resurfacing / Replacement</label>
+    </customValue>
+    <customValue>
+        <fullName>ABS Sensor Diagnosis and Repair</fullName>
+        <default>false</default>
+        <label>ABS Sensor Diagnosis and Repair</label>
+    </customValue>
+    <customValue>
+        <fullName>Engine Diagnostics Scan</fullName>
+        <default>false</default>
+        <label>Engine Diagnostics Scan</label>
+    </customValue>
+    <customValue>
+        <fullName>Battery Replacement</fullName>
+        <default>false</default>
+        <label>Battery Replacement</label>
+    </customValue>
+    <customValue>
+        <fullName>Alternator Test and Replacement</fullName>
+        <default>false</default>
+        <label>Alternator Test and Replacement</label>
+    </customValue>
+    <customValue>
+        <fullName>Starter Motor Replacement</fullName>
+        <default>false</default>
+        <label>Starter Motor Replacement</label>
+    </customValue>
+    <customValue>
+        <fullName>Oil and Filter Change</fullName>
+        <default>false</default>
+        <label>Oil and Filter Change</label>
+    </customValue>
+    <customValue>
+        <fullName>Spark Plug Replacement</fullName>
+        <default>false</default>
+        <label>Spark Plug Replacement</label>
+    </customValue>
+    <customValue>
+        <fullName>Transmission Fluid Service</fullName>
+        <default>false</default>
+        <label>Transmission Fluid Service</label>
+    </customValue>
+    <customValue>
+        <fullName>Coolant Flush</fullName>
+        <default>false</default>
+        <label>Coolant Flush</label>
+    </customValue>
+    <customValue>
+        <fullName>Radiator Fan Replacement</fullName>
+        <default>false</default>
+        <label>Radiator Fan Replacement</label>
+    </customValue>
+    <customValue>
+        <fullName>A/C Refrigerant Recharge</fullName>
+        <default>false</default>
+        <label>A/C Refrigerant Recharge</label>
+    </customValue>
+    <customValue>
+        <fullName>Wheel Alignment</fullName>
+        <default>false</default>
+        <label>Wheel Alignment</label>
+    </customValue>
+    <customValue>
+        <fullName>Suspension Bushing Replacement</fullName>
+        <default>false</default>
+        <label>Suspension Bushing Replacement</label>
+    </customValue>
+    <customValue>
+        <fullName>Power Steering Fluid Service</fullName>
+        <default>false</default>
+        <label>Power Steering Fluid Service</label>
+    </customValue>
+    <masterLabel>Possible Solution</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

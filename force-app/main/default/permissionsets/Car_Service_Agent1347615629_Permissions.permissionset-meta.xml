@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Allows custom permissions for Agentforce Agent : Car_Service_Agent&apos;s agent user : car_service_agent@00dgk00000o8zzl1988601955.ext.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Car_Service_Agent1347615629 Permissions</label>
+    <license>Einstein Agent</license>
+</PermissionSet>
