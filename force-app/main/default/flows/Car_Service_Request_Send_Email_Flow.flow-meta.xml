@@ -9,14 +9,6 @@
         <actionType>emailSimple</actionType>
         <flowTransactionModel>CurrentTransaction</flowTransactionModel>
         <inputParameters>
-            <name>recipientAddresses</name>
-            <value>
-                <collectionElements>
-                    <stringValue>hector.paulo@karimnot.com</stringValue>
-                </collectionElements>
-            </value>
-        </inputParameters>
-        <inputParameters>
             <name>senderType</name>
             <value>
                 <inputConfiguratorMode>Custom</inputConfiguratorMode>
@@ -31,28 +23,16 @@
             </value>
         </inputParameters>
         <inputParameters>
-            <name>composeEmailContent</name>
+            <name>useEmailTemplate</name>
             <value>
                 <stringValue>True</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
-            <name>emailSubject</name>
-            <value>
-                <elementReference>$Record.Name</elementReference>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>emailBody</name>
+            <name>emailTemplateId</name>
             <value>
                 <inputConfiguratorMode>Custom</inputConfiguratorMode>
-                <stringValue>&lt;p&gt;Hey there! &lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;New service request: {!$Record.Name} - &lt;/p&gt;&lt;p&gt;Car: {!$Record.Vehicle_Brand__c} {!$Record.Vehicle_Model__c}&lt;/p&gt;&lt;p&gt;Issue: {!$Record.Vehicle_Main_Symptom__c}&lt;/p&gt;</stringValue>
-            </value>
-        </inputParameters>
-        <inputParameters>
-            <name>sendRichBody</name>
-            <value>
-                <booleanValue>true</booleanValue>
+                <stringValue>00XgK00000OI8isUAD</stringValue>
             </value>
         </inputParameters>
         <inputParameters>
@@ -95,8 +75,16 @@
         <connector>
             <targetReference>Send_Car_Service_Email</targetReference>
         </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>NotEqualTo</operator>
+            <value>
+                <stringValue></stringValue>
+            </value>
+        </filters>
         <object>Service_Request__c</object>
-        <recordTriggerType>Create</recordTriggerType>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
         <triggerType>RecordAfterSave</triggerType>
     </start>
     <status>Active</status>

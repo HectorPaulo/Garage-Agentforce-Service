@@ -46,46 +46,25 @@
             <targetReference>FlowOutcome</targetReference>
         </connector>
         <inputAssignments>
+            <field>Brand__c</field>
+        </inputAssignments>
+        <inputAssignments>
             <field>Category__c</field>
-            <value>
-                <elementReference>varCategory</elementReference>
-            </value>
         </inputAssignments>
         <inputAssignments>
-            <field>Location__c</field>
-            <value>
-                <elementReference>varLocation</elementReference>
-            </value>
+            <field>Issue_Location__c</field>
         </inputAssignments>
         <inputAssignments>
-            <field>Possible_Solution__c</field>
-            <value>
-                <elementReference>varSuggestedSolution</elementReference>
-            </value>
+            <field>Model__c</field>
         </inputAssignments>
         <inputAssignments>
-            <field>Vehicle_Affected_System__c</field>
-            <value>
-                <elementReference>varSystem</elementReference>
-            </value>
+            <field>Suggested_Solution__c</field>
         </inputAssignments>
         <inputAssignments>
-            <field>Vehicle_Brand__c</field>
-            <value>
-                <elementReference>varBrand</elementReference>
-            </value>
+            <field>Symptom__c</field>
         </inputAssignments>
         <inputAssignments>
-            <field>Vehicle_Main_Symptom__c</field>
-            <value>
-                <elementReference>varSymptom</elementReference>
-            </value>
-        </inputAssignments>
-        <inputAssignments>
-            <field>Vehicle_Model__c</field>
-            <value>
-                <elementReference>varModel</elementReference>
-            </value>
+            <field>System__c</field>
         </inputAssignments>
         <object>Service_Request__c</object>
         <storeOutputAutomatically>true</storeOutputAutomatically>
